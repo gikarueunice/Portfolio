@@ -4,42 +4,422 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PORTFOLIO</title>
-   <link rel="stylesheet" href="style.css">
+   
 </head>
+<style>
+:root{
+    --background-color:rgb(255, 255, 255);
+    --color:black ;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color:var(--background-color);
+    max-height: max-content;
+    color: var(--color);
+}
+.header-container{
+    width: 100%;
+    position: fixed;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    justify-items: center;
+    background-color: #fff;
+    
+}
+.header{
+    display: flex;
+    /* border: 2px solid greenyellow; */
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    width:1200px;
+}
+
+.navlinks ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.navlinks ul li a{
+    text-decoration: none;
+    color:var(--color);
+}
+.home{
+    display: flex;
+    /* justify-content: space-between; */
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+    padding-top: 100px;
+}
+.prof-image{
+    text-align: center;
+}
+.prof-image img{
+    /* width: 40%; */
+    border-radius: 20px;
+    height: 70vh;
+    
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.Hero{
+    display: flex;
+    /* border:2px solid magenta; */
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.hero p{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+.hero-btns button{
+    background-color: teal;
+    color: #fff;
+    border-radius: 20px;
+    border: none;
+    padding: 10px;
+}
+.hero-btns button:hover{
+    background-color: blue;
+    color: white;
+}
+.hero-btns button a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.hero-text p{
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+.about{
+    background-color:rgba(215, 215, 220, 0.355);
+    padding: 20px;
+    /* width: 1200px; */
+}
+.about h2{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+.about-content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+.about-text{
+    text-align: center;
+    font-size: 1.5rem;
+}
+.about-text h3{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+.edecation{
+    margin-top: 30px;
+}
+.education-item{
+    background-color:rgba(215, 215, 215, 0.252);
+    border-radius: 10px;
+    margin-bottom: 30px;
+    padding: 20px;
+    & h4{
+        color:teal;
+    }
+    & .date{
+        color: rgb(255, 0, 0);
+    }
+}
+.section-title{
+    text-align: center;
+    margin-bottom: 60px;
+}
+.section-title h1{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+.section-title h1::after{
+    content: '';
+    background-color:  rgb(255, 0, 0);
+    width: 100px;
+    position: absolute; 
+
+   
+}
+.skills{
+    background-color: rgba(215, 215, 215, 0.252);
+    padding: 30px;
+    
+}
+.skills-content{
+    display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 50px;
+}
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.skill-item{
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+.skill-item:hover{
+    background-color: teal;
+    transform: translate(-3px);
+    cursor: pointer;
+}
+</style>
 <body>
     <div class="container">
-        <div class="header">
-            <h1>EUNICE WANJIRU</h1>
-            <div class="navlinks">
-                <ul>
-                    <li><a href="#">HOME</a></li>
+        <div class="header-container">
+            <div class="header">
+             <h1>EUNICE WANJIRU</h1>
+                <div class="navlinks">
+                 <ul>
+                    <li><a href="#home">HOME</a></li>
                     <li><a href="#about">ABOUT ME</a></li>
-                    <li><a href="#skill">SKILLS || PROJECTS</a></li>
+                    <li><a href="#skill">SKILLS</a></li>
+                    <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact"></a>CONTACTS</li>
-                </ul>
-                
+                        </ul>
+                    <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                 </button>
+                 </div>   
             </div>
-             
-            
         </div>
+
+         <!--home section-->
         <section>
-            <div class="Hero">
-                <p>I’m currently pursuing a degree in Computer Science, with a deep passion for coding and problem-solving. I believe in the power of technology to improve lives and am committed to contributing to a better future through innovation.</p>
+        <div class="home">
+            <div class="prof-image">
+                <img src="/Assets/Profile1.jpg" alt="Eunice Wanjiru Gikaru">
             </div>
+            <div class="Hero">
+                <div class="hero-text">
+                 <h1>EUNICE WANJIRU GIKARU</h1>
+                    <p>Im currently pursuing a degree in Computer Science, with a deep passion for coding and problem solving.
+                    <br> I believe in the power of technology to improve lives and am committed to contributing to a better future through innovation.</p>
+                    <div class="hero-btns">
+                        <button><a href="./Assets/Eunice Wanjiru Gikaru cv.pdf" target="_blank" class="btn">Download Resume</a></button>
+                        <button><a href="#contact" class="btn" >Contact Me</a></button>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>    
         </section>
+
+         <!--about section-->
         <section>
             <div class="about" id="about">
-               
+                <div class="section-title">
+                    <h2>ABOUT ME</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text" data-aos="fade-right" data-aos-duration="1000">
+                        <h3>Get to know me</h3>
+                        <p>I am a highly motivated and detail-oriented 2nd-year Computer Engineering student at Kirinyaga University, with a strong foundation in programming, web development, and data structures. My goal is to become a Full Stack Developer and Machine Learning/Data Analyst, leveraging my technical skills and passion for problem-solving to contribute to innovative projects and solutions.</p>
+                        <p>Outside of academics, I actively participate in the Kirinyaga University Tech Club and volunteer for Community Coding Initiatives, organizing coding boot camps to inspire young learners.</p>
+                    </div>
+                    <div class="education" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                        <div class="education-item">
+                            <h4>Kirinyaga University</h4>
+                            <span class="date">2023 - 2027 (Expected)</span>
+                            <p>Bachelor of Science in Computer Science</p>
+                            <p>Relevant Coursework: Programming, Data Structures, Algorithms, Web Development, Database Systems, Machine Learning Fundamentals.</p>
+                        </div>
+                        <div class="education-item">
+                            <h4>Gathungururu Girls High School</h4>
+                            <span class="date">2019 - 2022</span>
+                            <p>Kenya Certificate of Secondary Education (KCSE)</p>
+                            <p>Achieved a strong academic foundation in Mathematics, Physics, and Computer Studies.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
+
+        <!--skills section-->
         <section>
             <div class="skills" id="skills || projects">
-               
+                <div class="section-title">
+                    <h2>My Skills</h2>
+                </div>
+                <div class="skills-content">
+                    <div data-aos="fade-right" data-aos-duration="1000">
+                        <h3 style="margin-bottom: 20px; color: var(--dark-color); align-items: center;">Technical Skills</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">HTML5</div>
+                            <div class="skill-item">CSS</div>
+                            <div class="skill-item">JavaScript</div>
+                            <div class="skill-item">Java</div>
+                            <div class="skill-item">C</div>
+                            <div class="skill-item">C++</div>
+                            <div class="skill-item">Node.js</div>
+                            <div class="skill-item">Express.js</div>
+                            <div class="skill-item">Git</div>
+                            <div class="skill-item">GitHub</div>
+                        </div>
+                    </div>
+                    <div data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                        <h3 style="margin-bottom: 20px; color: var(--dark-color); align-items: center;">Soft Skills</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">Problem-solving</div>
+                            <div class="skill-item">Team Collaboration</div>
+                            <div class="skill-item">Time Management</div>
+                            <div class="skill-item">Attention to Detail</div>
+                            <div class="skill-item">Communication</div>
+                            <div class="skill-item">Adaptability</div>
+                            <div class="skill-item">Critical Thinking</div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
+
+         <!--project section-->
+        <section>
+        <div class="project">
+            <div class="section-title">
+                <h2>Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up" data-aos-duration="800">
+                    <div class="project-image">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>Designed and developed a responsive portfolio website showcasing my skills and projects.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="btn" style="padding: 8px 16px; font-size: 0.9rem;">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="project-image">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Weather Web Application</h3>
+                        <p>Built a weather app integrating with the OpenWeatherMap API, featuring real-time weather data and dynamic UI updates.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>API</span>
+                        </div>
+                        <a href="#" class="btn" style="padding: 8px 16px; font-size: 0.9rem;">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="project-image">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Data Structures Implementation</h3>
+                        <p>Implemented common data structures in Java with focus on optimizing time and space complexity.</p>
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>Algorithms</span>
+                            <span>Data Structures</span>
+                        </div>
+                        <a href="#" class="btn" style="padding: 8px 16px; font-size: 0.9rem;">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <div class="project-image">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Machine Learning Basics</h3>
+                        <p>Explored machine learning concepts using Python libraries like NumPy and Pandas for data analysis and visualization.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>NumPy</span>
+                            <span>Pandas</span>
+                        </div>
+                        <a href="#" class="btn" style="padding: 8px 16px; font-size: 0.9rem;">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+         <!--contact section-->
         <section>
             <div class="contact" id="contact">
-               
+                <div class="section-title">
+                    <h2>Contact Me</h2>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info" data-aos="fade-right" data-aos-duration="1000">
+                        <h3>Get In Touch</h3>
+                        <p>Feel free to reach out to me for any opportunities or just to say hello!</p>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>eunicegikaru36@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+254 790 908 517</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <span>github.com/eunicegikaru</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kirinyaga, Kenya</span>
+                        </div>
+                    </div>
+                    <div class="contact-form" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                        <form>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
             </div>
         </section>
        

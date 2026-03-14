@@ -13,6 +13,13 @@
     box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+.darkmode{
+    --primary-color: #020f29;
+    --secondary-color: #2c0202;
+    --dark-color: #010813;
+    --light-color: #010a10;
+    --text-color: #020a17;
+}
 
 html {
     scroll-behavior: smooth;
@@ -112,6 +119,7 @@ header {
     color: var(--primary-color);
 }
 
+
 .nav-menu {
     display: flex;
 }
@@ -198,6 +206,7 @@ header {
 .hero-text p {
     margin-bottom: 30px;
     font-size: 1.1rem;
+
 }
 
 .hero-btns {
